@@ -12,7 +12,7 @@ const todoRoute = require('./routes/todo.route');
 const authMiddleware = require('./middlewares/auth.middleware');
 
 const app = express();
-const port = process.env.PORT || 3000;
+const port = process.env.PORT || 3001;
 
 //For form
 app.use(bodyParser.urlencoded({ extended: false }));

@@ -57,10 +57,37 @@ li.ui-state-default{
     background:#fff;
     border:none;
     border-bottom:1px solid #ddd;
+    cursor: move;
+    padding: 10px 0;
 }
 
 li.ui-state-default:last-child{
     border-bottom:none;
+}
+
+li.ui-state-highlight {
+    background: #f0f8ff;
+    border: 2px dashed #007bff;
+    height: 50px;
+    line-height: 50px;
+}
+
+.task-text {
+    margin-left: 8px;
+}
+
+.task-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.task-actions .btn {
+    font-size: 12px;
+    padding: 2px 8px;
+}
+
+.checkbox input[type='checkbox'] {
+    margin-right: 5px;
 }
 
 .todo-footer{
